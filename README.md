@@ -1,2 +1,3 @@
 # Activity-one
-Just activity
+Vou estudar com mais enfasê linguagens de programação.
+print("Hello world!")
